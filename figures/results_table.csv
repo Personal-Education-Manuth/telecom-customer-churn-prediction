@@ -1,0 +1,7 @@
+Model,Setting,Accuracy,Precision,Recall,F1,ROC_AUC,CV F1 mean,CV F1 std
+KNN,A: Default,0.745,0.521,0.492,0.506,0.763,0.541,0.019
+Logistic Regression,A: Default,0.806,0.658,0.561,0.606,0.842,0.597,0.026
+Random Forest,A: Default,0.782,0.611,0.495,0.547,0.822,0.552,0.027
+KNN,B: Tuned,0.777,0.585,0.551,0.567,0.826,0.6,0.021
+Logistic Regression,B: Tuned,0.738,0.504,0.781,0.613,0.841,0.634,0.026
+Random Forest,B: Tuned,0.769,0.545,0.775,0.64,0.839,0.638,0.016
